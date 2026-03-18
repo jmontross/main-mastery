@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joshua — Main Branch Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span class="brand-name">Joshua</span>
+      </div>
+      <nav class="site-nav">
+        <a href="main-mastery.html" class="nav-link">Main Mastery</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#timeline" class="nav-link">Timeline</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Intro -->
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-kicker">Personal site / single page</p>
+          <h1 class="hero-title">Hi, I’m Joshua.</h1>
+          <p class="hero-subtitle">
+            Welcome to my <span class="code-inline">main</span> branch — the best parts of my work finally
+            merged, my old <span class="code-inline">master</span> just reviews the commits.
+          </p>
+          <p class="hero-body">
+            I design and build thoughtful, user-centered interfaces with clean code, clear structure, and just enough personality to stay memorable.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn primary-btn">View my projects</a>
+            <a href="main-mastery.html" class="btn ghost-btn">Explore main-mastery</a>
+          </div>
+        </div>
+        <div class="hero-aside">
+          <div class="hero-card">
+            <p class="hero-card-label">Now shipping</p>
+            <p class="hero-card-title">Front-end engineering</p>
+            <p class="hero-card-meta">UI · UX · Systems thinking</p>
+          </div>
+          <p class="hero-easter-egg">
+            <span class="dot"></span>
+            Git status: <span class="code-inline">working tree clean</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section-header">
+          <h2>Skills</h2>
+          <p>A quick snapshot of what I bring to a codebase.</p>
+        </header>
+
+        <div class="skill-filters" aria-label="Filter skills">
+          <button class="chip skill-filter active" data-skill-filter="all">All</button>
+          <button class="chip skill-filter" data-skill-filter="languages">Languages</button>
+          <button class="chip skill-filter" data-skill-filter="tools">Frameworks &amp; Tools</button>
+          <button class="chip skill-filter" data-skill-filter="soft">Soft skills</button>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card" data-skill-category="languages">
+            <h3>Languages</h3>
+            <ul>
+              <li><span>JavaScript</span> — building interactive UIs.</li>
+              <li><span>TypeScript</span> — types that actually help.</li>
+              <li><span>HTML5</span> — semantic, accessible structure.</li>
+              <li><span>CSS3</span> — layout, animation, and polish.</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card" data-skill-category="tools">
+            <h3>Frameworks &amp; Tools</h3>
+            <ul>
+              <li><span>React</span> — component-driven architectures.</li>
+              <li><span>Node.js</span> — light backend & tooling work.</li>
+              <li><span>Git &amp; GitHub</span> — branching with intent.</li>
+              <li><span>Design systems</span> — tokens, patterns, and reuse.</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card" data-skill-category="soft">
+            <h3>Soft skills</h3>
+            <ul>
+              <li><span>Communication</span> — translating between dev and design.</li>
+              <li><span>Ownership</span> — from rough idea to shipped feature.</li>
+              <li><span>Collaboration</span> — pairing, feedback, and reviews.</li>
+              <li><span>Learning</span> — always iterating on the next commit.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects / Portfolio -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <header class="section-header">
+          <h2>Projects</h2>
+          <p>Some commits I’m proud to have pushed.</p>
+        </header>
+
+        <div class="projects-grid">
+          <article class="card project-card">
+            <h3>Branchboard</h3>
+            <p>
+              A lightweight kanban-style board for tracking branches, pull requests, and release notes in one
+              focused view.
+            </p>
+            <div class="tag-row">
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+            <a href="#" class="btn text-btn">View project</a>
+          </article>
+
+          <article class="card project-card">
+            <h3>Commit Canvas</h3>
+            <p>
+              An interactive timeline that turns git history into a visual story of how features evolved over
+              time.
+            </p>
+            <div class="tag-row">
+              <span class="tag">TypeScript</span>
+              <span class="tag">Data Viz</span>
+              <span class="tag">UI Design</span>
+            </div>
+            <a href="#" class="btn text-btn">View project</a>
+          </article>
+
+          <article class="card project-card">
+            <h3>Pixel Pull Request</h3>
+            <p>
+              A playful micro-site that lets teammates “approve” changes with animations and emoji-powered
+              reactions.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Front-end</span>
+              <span class="tag">Micro-interactions</span>
+              <span class="tag">Accessibility</span>
+            </div>
+            <a href="#" class="btn text-btn">View project</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline / Experience -->
+    <section class="section" id="timeline">
+      <div class="container">
+        <header class="section-header">
+          <h2>Timeline</h2>
+          <p>A quick log of how I got here.</p>
+        </header>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">2026</p>
+              <h3>Front-end Engineer</h3>
+              <p>Shipping polished interfaces, collaborating with design, and keeping the UI repo happily on <span class="code-inline">main</span>.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">2024–2025</p>
+              <h3>Product-focused Developer</h3>
+              <p>Bridged design and engineering, ran experiments, and measured impact beyond the diff.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">Earlier commits</p>
+              <h3>Learning, tinkering, shipping</h3>
+              <p>From small side projects to production features, steadily refactoring skills with each new commit.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact / Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-inner">
+      <section class="contact">
+        <h2>Let’s talk</h2>
+        <p>Email me at <a href="mailto:you@example.com">you@example.com</a> or find me here:</p>
+        <div class="footer-links">
+          <a href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="#" target="_blank" rel="noopener noreferrer">Twitter</a>
+        </div>
+      </section>
+      <section class="footer-meta">
+        <p class="footer-tagline">
+          This page lives on <span class="code-inline">main</span>; the personality was branched from
+          <span class="code-inline">master</span> and fast-forward merged.
+        </p>
+        <p class="footer-note">
+          Last updated on a small but intentional commit to <span class="code-inline">main</span>.
+        </p>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </footer>
+</body>
+</html>
